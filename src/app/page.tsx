@@ -1,5 +1,6 @@
 "use client";
 
+import ContactSection from "./components/ContactSection";
 import { useMemo, useState } from "react";
 import {
   ArrowRight,
@@ -178,12 +179,12 @@ export default function Home() {
         <div className="hero-content">
           <span className="eyebrow hero-eyebrow">
             <span className="eyebrow-line" />
-            THE ART OF BEAUTIFUL LIVING
+            PREMIUM FURNITURE & INTERIOR SOLUTIONS
           </span>
           <h1>
             Make room for
             <br />
-            <em>better living.</em>
+            better living.
           </h1>
           <p>
             Thoughtfully designed furniture. Beautifully crafted spaces.
@@ -191,10 +192,10 @@ export default function Home() {
           </p>
           <div className="hero-buttons">
             <a href="#shop" className="button button-gold">
-              EXPLORE COLLECTION <ArrowRight size={16} />
+              EXPLORE OUR COLLECTION <ArrowRight size={16} />
             </a>
             <a href="#craftsmanship" className="button button-outline">
-              DISCOVER OUR STORY
+              ABOUT GOLD WOOD
             </a>
           </div>
           <div className="hero-note">
@@ -218,8 +219,8 @@ export default function Home() {
       <section className="section categories-section" id="collections">
         <div className="section-heading">
           <div>
-            <span className="eyebrow">EXPLORE OUR WORLD</span>
-            <h2>Spaces, <em>beautifully furnished.</em></h2>
+            <span className="eyebrow">EXPLORE OUR COLLECTIONS</span>
+            <h2>Furniture That Defines Your Space.</h2>
           </div>
           <a href="#shop" className="text-link">
             VIEW ALL COLLECTIONS <ArrowUpRight size={16} />
@@ -269,15 +270,15 @@ export default function Home() {
       <section className="section products-section" id="shop">
         <div className="section-heading">
           <div>
-            <span className="eyebrow">THE GOLD WOOD EDIT</span>
-            <h2>Considered pieces. <em>Lasting beauty.</em></h2>
+            <span className="eyebrow">OUR FURNITURE COLLECTION</span>
+            <h2>Exceptional Furniture. Enduring Quality.</h2>
             <p className="section-description">
               Explore furniture selected to bring comfort, character and
               timeless style into your space.
             </p>
           </div>
           <a href="#contact" className="text-link">
-            NEED HELP CHOOSING? <ArrowUpRight size={16} />
+            NEED ASSISTANCE? <ArrowUpRight size={16} />
           </a>
         </div>
 
@@ -368,8 +369,8 @@ export default function Home() {
       <section className="craft-section" id="craftsmanship">
         <div className="craft-image" />
         <div className="craft-content">
-          <span className="eyebrow">MADE AROUND YOUR VISION</span>
-          <h2>Your space.<br /><em>Your style.<br />Your furniture.</em></h2>
+          <span className="eyebrow">BESPOKE FURNITURE SOLUTIONS</span>
+          <h2>Bespoke Furniture.<br />Designed Around Your Needs.</h2>
           <p>
             Have something special in mind? From bespoke dining tables
             to carefully designed wardrobes, explore furniture made
@@ -381,16 +382,16 @@ export default function Home() {
             target="_blank"
             rel="noreferrer"
           >
-            DISCUSS A CUSTOM PROJECT <ArrowUpRight size={16} />
+            REQUEST A BESPOKE FURNITURE CONSULTATION <ArrowUpRight size={16} />
           </a>
-          <span className="craft-caption">BESPOKE DESIGN · PERSONAL DETAIL · DISTINCTIVE SPACES</span>
+          <span className="craft-caption">CUSTOM DESIGN · QUALITY CRAFTSMANSHIP · FUNCTIONAL SPACES</span>
         </div>
       </section>
 
       <section className="section about-section" id="about">
         <div className="about-copy">
-          <span className="eyebrow">A DIFFERENT WAY TO FURNISH</span>
-          <h2>Furniture is more than what fills a room. <em>It&apos;s what makes it yours.</em></h2>
+          <span className="eyebrow">OUR APPROACH TO FURNITURE & INTERIORS</span>
+          <h2>Furniture That Enhances the Character and Function of Every Space.</h2>
           <p>
             At Gold Wood, we believe beautiful spaces begin with thoughtful
             choices. We bring together furniture for everyday living,
@@ -398,7 +399,7 @@ export default function Home() {
             for made-to-measure creations.
           </p>
           <a href="#contact" className="text-link">
-            GET TO KNOW GOLD WOOD <ArrowRight size={16} />
+            LEARN MORE ABOUT GOLD WOOD <ArrowRight size={16} />
           </a>
         </div>
         <div className="about-image" />
@@ -406,16 +407,17 @@ export default function Home() {
 
       <section className="custom-banner">
         <div>
-          <span className="eyebrow">LET&apos;S CREATE SOMETHING BEAUTIFUL</span>
-          <h2>Have a space in mind?</h2>
-          <p>Tell us what you are looking for. Let&apos;s find the right furniture together.</p>
+          <span className="eyebrow">PERSONALISED FURNITURE CONSULTATION</span>
+          <h2>Discuss Your Furniture Requirements.</h2>
+          <p>Contact our team to discuss your preferred designs, specifications and furniture requirements.</p>
         </div>
         <a href="#contact" className="button button-gold">
-          START A CONVERSATION <ArrowRight size={16} />
+          CONTACT OUR TEAM <ArrowRight size={16} />
         </a>
       </section>
 
-      <footer className="footer" id="contact">
+      <ContactSection />
+      <footer className="footer">
         <div className="footer-main">
           <div className="footer-brand">
             <a href="#" className="brand footer-logo">

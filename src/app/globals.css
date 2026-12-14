@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap');
 @import "tailwindcss";
 
 :root {
@@ -213,7 +213,7 @@ button { cursor: pointer; }
   margin-top: 45px;
   color: #e5d6c4;
   font-family: 'Playfair Display', serif;
-  font-style: italic;
+
   font-size: 14px;
 }
 
